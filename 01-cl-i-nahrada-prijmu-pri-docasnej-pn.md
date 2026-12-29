@@ -220,6 +220,12 @@ Odsek 4 oprávňuje zamestnávateľa kontrolovať, či sa dočasne práceneschop
 
 Príklad: Lekár zaznamená neschopnosť elektronicky. Sociálna poisťovňa o nej upovedomí zamestnávateľa 4. dňa mesiaca; tento deň sa považuje za deň uplatnenia nároku, hoci zamestnanec zamestnávateľovi nič nepredložil.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/54/2018](https://obcan.justice.sk/content/public/item/34bf5ffe-8220-48f8-a26d-7866a953afaf) — 29. 6. 2020, rozhodnutie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-54-2018.md)
+  > „Zákon síce v tomto smere bližšie hovorí o povinnosti zamestnanca predkladať preukaz o trvaní dočasnej pracovnej neschopnosti, ale táto povinnosť sa vzťahuje len za účelom uplatnenia nároku na náhradu príjmu ako už bolo vyššie spomenuté ( § 9 zákona č. 462/2003 Z.z. o náhrade príjmu pri dočasnej pracovnej neschopnosti). V danom prípade je potrebné rozlišovať aká povinnosť vzniká zamestnancovi pri jeho dočasnej pracovnej neschopnosti voči zamestnávateľovi (upovedomiť zamestnávateľa o prekážke v práci a o jej predpokladanom trvaní bez zbytočného odkladu; preukázať jej trvanie) a zároveň voči sociálnej poisťovni z dôvodu uplatnenia nároku na náhradu príjmu.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia pred zavedením elektronickej PN; podľa aktuálneho § 9 ods. 1 sa náhrada príjmu uplatňuje u zamestnávateľa a pri ePN sa za uplatnenie považuje oznámenie Sociálnej poisťovne zamestnávateľovi.
+
 ### § 10
 
 **Znenie predpisu:**

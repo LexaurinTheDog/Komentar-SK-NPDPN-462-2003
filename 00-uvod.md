@@ -35,7 +35,7 @@ Výklad sa zameriava na účel ustanovení, rozbor jednotlivých odsekov a písm
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. Odkazy na iné predpisy sa uvádzajú v podobe, v akej ich obsahuje zdroj. **Judikatúra nie je súčasťou tejto verzie** komentára.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. Odkazy na iné predpisy sa uvádzajú v podobe, v akej ich obsahuje zdroj. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára.
 
 ## Licencia a výhrada
 
